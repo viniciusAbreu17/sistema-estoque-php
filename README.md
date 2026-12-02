@@ -6,7 +6,6 @@ Projeto de portfólio criado durante o curso de Análise e Desenvolvimento de Si
 
 ## 📸 Capturas de tela
 
-> Os arquivos abaixo ficam na pasta `docs/`. Ajuste os nomes caso suas imagens tenham nomes diferentes.
 
 | Login | Painel |
 |---|---|
